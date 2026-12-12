@@ -215,12 +215,3 @@ Dans le dépôt de développement, la branche `main` est protégée : une Pull R
 
 ---
 
-## 9. Équipe
-
-Projet réalisé dans le cadre d'un **stage de fin d'année chez Sanad Global Solutions** (Casablanca, 2026).
-
-| Membre | Rôle |
-|--------|------|
-| **Nouha Camara** — [GitHub](https://github.com/CamaraNouha) · [LinkedIn](https://www.linkedin.com/in/nouha-camara-1aa150285/) | Partie IA : pipeline OCR et traitement des documents, chatbot médical RAG |
-| [@Berradaimane](https://github.com/Berradaimane) | <!-- à compléter --> |
-| [@hibahamd19](https://github.com/hibahamd19) | <!-- à compléter --> |
